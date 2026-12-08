@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://watengu.github.io/promo-board-demo/sitemap.xml
